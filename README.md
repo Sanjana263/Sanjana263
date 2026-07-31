@@ -22,9 +22,9 @@
 
 ### About Me
 
-- 🎓 B.Tech in Computer Science at **Banasthali Vidyapith**, Rajasthan (2024 – 2028)
-- 🔐 Most interested in **full-stack development** and **applied security** — I like building things that touch real APIs and real data, not toy demos
-- 🏆 Compete in hackathons — **Smart India Hackathon 2024** and the **Rajasthan State Level Hackathon**
+- 🎓 B.Tech in Computer Science at **Banasthali Vidyapith**, Rajasthan (2024 - 2028)
+- 🔐 Most interested in **full-stack development** and **applied security** - I like building things that touch real APIs and real data, not toy demos
+- 🏆 Compete in hackathons - **Smart India Hackathon 2024** and the **Rajasthan State Level Hackathon**
 - 🧩 I learn a new framework by shipping something with it, not by reading docs first
 - 📍 Based in Jaipur, Rajasthan
 - 💼 Open to **Software Engineering Internships**
@@ -64,7 +64,7 @@ Full-stack app that scores your digital exposure by checking for leaked emails, 
 
 **🤖 [AI-Powered GitHub PR Reviewer](https://github.com/Sanjana263/pr-review-bot)**
 
-Bot that pulls PR diffs via the GitHub REST API, sends them to Gemini for review, and posts the feedback straight back as PR comments — catching bugs and style issues before a human has to.
+Bot that pulls PR diffs via the GitHub REST API, sends them to Gemini for review, and posts the feedback straight back as PR comments - catching bugs and style issues before a human has to.
 
 `Node.js` `GitHub API` `Gemini API`
 
